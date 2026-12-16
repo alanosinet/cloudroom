@@ -41,8 +41,8 @@
     "bb-app": "workspace:*",
     "electron-updater": "^6.8.3",
     "semver": "^7.7.0",
-    "ws": "^8.19.0",
-    "zod": "^4.3.6"
+    "ws": "^8.23.0",
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudroom/config": "workspace:*",
